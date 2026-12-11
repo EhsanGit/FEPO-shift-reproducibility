@@ -1,0 +1,9 @@
+data/fepo_output/
+work/
+output/*
+!output/.gitkeep
+*_local.md
+__pycache__/
+*.pyc
+.DS_Store
+*.part

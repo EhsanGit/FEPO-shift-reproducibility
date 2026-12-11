@@ -1,0 +1,36 @@
+file	source	md5
+maps/change_maps.nc	/data/planet4health/fepo_diagnostics_thr1/yearly/diag_<year>.nc	f0b2a6f3016b7785c0b2aba89fb32687
+maps/climate_change.nc	/data/planet4health/fepo_climate_drivers/yearly/clim_<year>.nc	db8c3173960c1dc06924a5f4e1734510
+maps/clusters.nc	/data/planet4health/fepo_hotspot_clusters/clusters.nc	856465548769b60d6f1fb77fc2a4c6be
+maps/mean_density.nc	/data/planet4health/fepo_diagnostics_thr1/yearly/diag_<year>.nc	5669dfec2893164b023b3d5f3d8897cf
+maps/phenology.nc	/data/planet4health/fepo_diagnostics_thr1/yearly/diag_<year>.nc	2fe2c54d7b57281ffcd9b042e1c72f56
+static/elevation.nc	/data/climos/mhm_input/climos/morph/dem_2024.nc	db51ecc04e2fe6a96802870141a0d186
+static/roi_mask_iberia.nc	~/project/p4h/mhm_production/resources/hydrobasins_ip/roi_mask_iberia.nc	2c6d02ebde57a08633aea693ab6512a2
+tables/climate_trend.csv	/data/planet4health/fepo_climate_drivers/climate_trend.csv	7c18874d8dedab55a2d16367fb5702f9
+tables/cluster_shift_sp_00.csv	/data/planet4health/fepo_hotspot_clusters/cluster_shift_sp_00.csv	0fe25a7f756ca5e2262376bf7a6c001a
+tables/cluster_shift_sp_01.csv	/data/planet4health/fepo_hotspot_clusters/cluster_shift_sp_01.csv	2fb69142d533d02aeb46d2bac0fca99e
+tables/cluster_shift_sp_02.csv	/data/planet4health/fepo_hotspot_clusters/cluster_shift_sp_02.csv	e443f70805130e97c01697d5260f7a71
+tables/cluster_shift_trends.csv	/data/planet4health/fepo_hotspot_clusters/cluster_shift_trends.csv	d0a79f2041b102d0cacb152579bc411a
+tables/cluster_shift_trends_buffer10.csv	fepo_cluster_shift.py --buffer 10 on /data/planet4health/fepo_diagnostics_thr1 and fepo_hotspot_clusters/clusters.nc	2019fab001fe1a51888bbf834a407bfb
+tables/cluster_shift_trends_buffer40.csv	fepo_cluster_shift.py --buffer 40 on /data/planet4health/fepo_diagnostics_thr1 and fepo_hotspot_clusters/clusters.nc	ecc4b2105145286a905a915c28d9042c
+tables/clusters_sp_00.csv	/data/planet4health/fepo_hotspot_clusters/clusters_sp_00.csv	5e67454cb474d6f44f22aedf867a9213
+tables/clusters_sp_01.csv	/data/planet4health/fepo_hotspot_clusters/clusters_sp_01.csv	1d488a8e91b668f70ac5a81e13143523
+tables/clusters_sp_02.csv	/data/planet4health/fepo_hotspot_clusters/clusters_sp_02.csv	400d83fcb78c545c6af11a89671a7e2f
+tables/diag_yearly.csv	/data/planet4health/fepo_diagnostics_thr1/diag_yearly.csv	8824b0b2c3b9c7754f58813d8bcfa8ba
+tables/drivers_profile.csv	/data/planet4health/fepo_climate_drivers/drivers_profile.csv	b0923bacdf01eb1b25114c7537a60d9f
+tables/drivers_spatial.csv	/data/planet4health/fepo_climate_drivers/drivers_spatial.csv	13f400a5776a2c97c5395d8d74d81ffe
+tables/drivers_temporal.csv	/data/planet4health/fepo_climate_drivers/drivers_temporal.csv	cba5dd35625de9ced8449e8fa697fc18
+tables/elevation_trend.csv	/data/planet4health/fepo_diagnostics_thr1/elevation_trend.csv	3c2cccd834ffd57ad4b11cdf736a48fe
+tables/fdr.csv	/data/planet4health/fepo_hotspot_clusters/fdr.csv	ba0640d9e22778bc641e30fbf54a23dd
+tables/hotspots_yearly.csv	/data/planet4health/fepo_hotspot_clusters/hotspots_yearly.csv	87ac1c308f07184a3d5b95c602161d9d
+tables/jackknife_trends.csv	/data/planet4health/fepo_wet_dry/jackknife_trends.csv	2f99178b6b785af5e30907ad1fc41f0f
+tables/lat_profile.csv	/data/planet4health/fepo_hotspot_clusters/lat_profile.csv	be3b5da830f5d483d0845eef4cb819ef
+tables/metrics_yearly_thr1.csv	/data/planet4health/fepo_shift_multiyear_thr1/metrics_yearly.csv	f96eaa55bdad465f943efc5832e01fac
+tables/period_length.csv	/data/planet4health/fepo_period_length/period_length.csv	157b4af5ef77e4140d6ddec0d78b089e
+tables/sensitivity_hotspots.csv	/data/planet4health/fepo_sensitivity/sensitivity_hotspots.csv	e8a8128acf8c089fc39477ecd3bf5989
+tables/sensitivity_threshold.csv	/data/planet4health/fepo_sensitivity/sensitivity_threshold.csv	dbac17a03c368b903a1e2ee3d0d5755c
+tables/trends_thr0.5.csv	/data/planet4health/fepo_shift_multiyear_thr0.5/trends.csv	8da771e463a71c2b3f1cb3225a34f945
+tables/trends_thr1.csv	/data/planet4health/fepo_shift_multiyear_thr1/trends.csv	2a87d82c695d22a290b7c0a127ebc5ea
+tables/trends_thr2.csv	/data/planet4health/fepo_shift_multiyear_thr2/trends.csv	621b0c87e787adba5d365bc082f96777
+tables/wet_dry_density.csv	/data/planet4health/fepo_wet_dry/wet_dry_density.csv	6bc6f80deda1447005167b7236979dde
+tables/wet_dry_years.csv	/data/planet4health/fepo_wet_dry/wet_dry_years.csv	cae297f26e5b832f31cade5b65bb624e

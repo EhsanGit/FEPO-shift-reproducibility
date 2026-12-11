@@ -1,0 +1,50 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below, together with the accompanying article."
+title: "Codebase for: Climate-driven redistribution of predicted phlebotomine sand fly densities in the Iberian Peninsula"
+authors:
+  - family-names: Modiri
+    given-names: Ehsan
+    affiliation: "Helmholtz Centre for Environmental Research - UFZ"
+    orcid: "https://orcid.org/0000-0002-4432-0343"
+version: 1.0.0
+date-released: 2026-12-11
+license: MIT
+repository-code: "https://github.com/EhsanGit/FEPO-shift-reproducibility"
+keywords:
+  - sand flies
+  - Phlebotomus
+  - leishmaniasis
+  - vector abundance
+  - climate change
+  - Iberian Peninsula
+  - FEPO
+  - Planet4Health
+references:
+  - type: article
+    title: "Climate-driven redistribution of predicted phlebotomine sand fly densities in the Iberian Peninsula"
+    journal: "Climatic Change"
+    status: submitted
+    authors:
+      - family-names: "Modiri"
+        given-names: "Ehsan"
+      - family-names: "Soheili"
+        given-names: "Majid"
+      - family-names: "Maia"
+        given-names: "Carla"
+      - family-names: "Berriatua"
+        given-names: "Eduardo"
+      - family-names: "Blesic"
+        given-names: "Suzana"
+      - family-names: "Samaniego"
+        given-names: "Luis"
+  - type: dataset
+    title: "FEPO daily sandfly densities for the Iberian Peninsula, 1999–2022"
+    doi: 10.5281/zenodo.24108130
+    version: "1.0"
+    authors:
+      - family-names: Modiri
+        given-names: Ehsan
+      - family-names: Soheili
+        given-names: Majid
+      - family-names: Samaniego
+        given-names: Luis

@@ -1,0 +1,16 @@
+name: fepo_shift
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - numpy=2.2
+  - pandas=2.3
+  - scipy=1.15
+  - xarray=2025.6
+  - netcdf4=1.7
+  - dask=2025.12
+  - matplotlib=3.10
+  - cartopy=0.25
+  - shapely
+  - pyproj
+  - requests

@@ -1,0 +1,39 @@
+{
+  "title": "Codebase for: Climate-driven redistribution of predicted phlebotomine sand fly densities in the Iberian Peninsula",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "description": "<p>Python code to reproduce the figures, tables and statistics of the manuscript <em>Climate-driven redistribution of predicted phlebotomine sand fly densities in the Iberian Peninsula</em> (submitted to Climatic Change). The study analyses the daily densities of <em>Phlebotomus papatasi</em>, <em>P. perniciosus</em> and <em>P. sergenti</em> predicted by the FEPO model on a 1/64&deg; grid for 1999&ndash;2022: the density-weighted centroids, northern fronts, occupied area and elevation, persistent hotspots and their movement, the latitudinal profiles of the change, and the relation to the climate of the model input.</p><p>The figure and table scripts read the plotting-stage data included in the repository (<code>run_all.py</code>). The analysis that produced these data (<code>pipeline/</code>) starts from the FEPO output archived on Zenodo, which <code>download_data.py</code> retrieves.</p>",
+  "creators": [
+    {
+      "name": "Modiri, Ehsan",
+      "affiliation": "Helmholtz Centre for Environmental Research - UFZ",
+      "orcid": "0000-0002-4432-0343"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "sand flies",
+    "Phlebotomus",
+    "leishmaniasis",
+    "vector abundance",
+    "climate change",
+    "Iberian Peninsula",
+    "FEPO",
+    "Planet4Health"
+  ],
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24108130",
+      "relation": "requires",
+      "resource_type": "dataset",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.24088777",
+      "relation": "references",
+      "resource_type": "software",
+      "scheme": "doi"
+    }
+  ]
+}
