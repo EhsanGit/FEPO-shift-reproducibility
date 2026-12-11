@@ -87,7 +87,7 @@ The maps use coastlines, borders and, in Fig. D2, provincial borders and towns f
 
 ## Citation
 
-If you use this code, please cite the article and this repository (see `CITATION.cff`). If you use the FEPO output, please also cite the dataset ([doi:10.5281/zenodo.24108130](https://doi.org/10.5281/zenodo.24108130)).
+If you use this code, please cite the article and this repository ([doi:10.5281/zenodo.25075842](https://doi.org/10.5281/zenodo.25075842)); see `CITATION.cff`. If you use the FEPO output, please also cite the dataset ([doi:10.5281/zenodo.24108130](https://doi.org/10.5281/zenodo.24108130)).
 
 ## Licence
 
