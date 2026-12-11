@@ -39,3 +39,7 @@ The first two steps read all daily FEPO files (24 files, about 15 GB) and take o
 - Step 4 reads the daily FEPO input fields: `Meteorology/{tavg,tmin,tmax,pre}.nc` (EMO-1) and `Hydrology/SWC_L01.nc`, `SWC_L02.nc` (mHM soil water), scaled to 0–1 as FEPO reads them. They are not public. Without them, step 4 is skipped and `data/` keeps the climate results of the manuscript.
 
 The trap data used in the manuscript are not public and are not part of this repository. These are the FEPO training data (Table 1, sites in Fig. D2) and the CLIMOS light-trap catches of 2023–2024 (Table 4, Fig. D2).
+
+## Check
+
+The whole pipeline was run on EVE from the 24 Zenodo files (checksums verified against the record), with the FEPO input fields for step 4, followed by `build_data.py` (2 h 8 min on one core). All maps and 21 of the 28 tables in `data/` are identical to that run; six tables differ by less than 1e-10, from the order of floating-point sums. `diag_yearly.csv` is taken from that run: in the earlier files, the column `mean_p_pres_apr_oct` of some years came from a previous formula of the probability of presence. This column is not used in the manuscript, and all its other columns agree.

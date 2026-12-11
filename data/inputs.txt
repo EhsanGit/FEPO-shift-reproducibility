@@ -16,7 +16,7 @@ tables/cluster_shift_trends_buffer40.csv	fepo_cluster_shift.py --buffer 40 on /d
 tables/clusters_sp_00.csv	/data/planet4health/fepo_hotspot_clusters/clusters_sp_00.csv	5e67454cb474d6f44f22aedf867a9213
 tables/clusters_sp_01.csv	/data/planet4health/fepo_hotspot_clusters/clusters_sp_01.csv	1d488a8e91b668f70ac5a81e13143523
 tables/clusters_sp_02.csv	/data/planet4health/fepo_hotspot_clusters/clusters_sp_02.csv	400d83fcb78c545c6af11a89671a7e2f
-tables/diag_yearly.csv	/data/planet4health/fepo_diagnostics_thr1/diag_yearly.csv	8824b0b2c3b9c7754f58813d8bcfa8ba
+tables/diag_yearly.csv	pipeline/run_pipeline.py from the Zenodo FEPO output (fepo_diagnostics_thr1/diag_yearly.csv)	53ae8407d5790e8603eb872e17ee3b96
 tables/drivers_profile.csv	/data/planet4health/fepo_climate_drivers/drivers_profile.csv	b0923bacdf01eb1b25114c7537a60d9f
 tables/drivers_spatial.csv	/data/planet4health/fepo_climate_drivers/drivers_spatial.csv	13f400a5776a2c97c5395d8d74d81ffe
 tables/drivers_temporal.csv	/data/planet4health/fepo_climate_drivers/drivers_temporal.csv	cba5dd35625de9ced8449e8fa697fc18
